@@ -17,7 +17,7 @@
       <h3>🎯 INTEREST & SKILLS</h3>
       <hr>
       <pre>
-<b>FOCUS</b>    • Coder & Penetration Testing (larp0)
+<b>FOCUS</b>    • HolyC ?!? (larp0)
 <b>STACK</b>    • Laravel | Flask | PostgreSQL
 <b>CERT/CSF</b> • CCNA
       </pre>
